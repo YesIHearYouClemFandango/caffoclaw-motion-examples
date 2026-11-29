@@ -1,242 +1,138 @@
 [
  {
-  "technique": "Dolly zoom reveal",
-  "atlas_card": "T-FILM-DOLLY-ZOOM-REVEAL",
-  "film": "Plein Air",
-  "watch": "https://www.youtube.com/watch?v=24DY0Gz3CDU&t=129s",
-  "pitch": "Dolly in and widen the lens together: the foreground rushes past while the far mountains shrink, then hold.",
+  "technique": "Extruded type",
+  "atlas_card": "T-FILM-EXTRUDED-TYPE",
+  "film": "Bakery site trailer",
+  "how": "new card from our film",
+  "watch": "https://eatlalascakes.com/#trailer",
+  "pitch": "Draw the word 16 to 18 times, each copy one step further down and right, farthest first, then the face on top.",
   "files": [
-   "plein-air/dolly-zoom-reveal/clip-129-141.5s.mp4",
-   "plein-air/dolly-zoom-reveal/frame-129.0s.jpg",
-   "plein-air/dolly-zoom-reveal/frame-133.0s.jpg",
-   "plein-air/dolly-zoom-reveal/frame-137.0s.jpg",
-   "plein-air/dolly-zoom-reveal/frame-141.0s.jpg"
+   "bakery-trailer/extruded-type/clip-019.3-021.9s.mp4",
+   "bakery-trailer/extruded-type/frame-002.07s.jpg",
+   "bakery-trailer/extruded-type/frame-019.9s.jpg",
+   "bakery-trailer/extruded-type/frame-021.77s.jpg",
+   "bakery-trailer/extruded-type/frame-044.9s.jpg"
   ]
  },
  {
-  "technique": "Brush band wipe",
-  "atlas_card": "T-FILM-BRUSH-BAND-WIPE",
-  "film": "Plein Air",
-  "watch": "https://www.youtube.com/watch?v=24DY0Gz3CDU&t=36s",
-  "pitch": "The next shot is painted on in seven horizontal bands with streaky leading edges that start at different times.",
+  "technique": "Orbiting ring text",
+  "atlas_card": "T-FILM-RING-TEXT-ORBIT",
+  "film": "Bakery site trailer",
+  "how": "new card from our film",
+  "watch": "https://eatlalascakes.com/#trailer",
+  "pitch": "Letters sit on a slowly turning circle; a dashed ring turns the opposite way; a small star can ride the ring.",
   "files": [
-   "plein-air/brush-band-wipe/clip-035.5-038s.mp4",
-   "plein-air/brush-band-wipe/clip-175-177.5s.mp4",
-   "plein-air/brush-band-wipe/frame-036.5s.jpg",
-   "plein-air/brush-band-wipe/frame-176.0s.jpg"
+   "bakery-trailer/ring-texorbit/clip-006-008s.mp4",
+   "bakery-trailer/ring-texorbit/clip-035.1-037s.mp4",
+   "bakery-trailer/ring-texorbit/frame-006.4s.jpg",
+   "bakery-trailer/ring-texorbit/frame-007.4s.jpg",
+   "bakery-trailer/ring-texorbit/frame-035.5s.jpg",
+   "bakery-trailer/ring-texorbit/frame-036.5s.jpg"
   ]
  },
  {
-  "technique": "Aurora curtains",
-  "atlas_card": "T-FILM-AURORA-CURTAINS",
-  "film": "Plein Air",
-  "watch": "https://www.youtube.com/watch?v=24DY0Gz3CDU&t=140s",
-  "pitch": "Two curtains of glowing strokes are born outward from a point and bottom-up, then sway slowly over the night sky.",
+  "technique": "Condensed word slams",
+  "atlas_card": "T-FILM-CONDENSED-WORD-SLAMS",
+  "film": "Bakery site trailer",
+  "how": "new card from our film",
+  "watch": "https://eatlalascakes.com/#trailer",
+  "pitch": "One word or line per beat scales from 1.35x to 1x in 0.22 s on a fast ease-out, stacked down a page.",
   "files": [
-   "plein-air/aurora-curtains/clip-140.5-152.5s.mp4",
-   "plein-air/aurora-curtains/frame-141.5s.jpg",
-   "plein-air/aurora-curtains/frame-143.5s.jpg",
-   "plein-air/aurora-curtains/frame-152.0s.jpg"
+   "bakery-trailer/condensed-word-slams/clip-004-008s.mp4",
+   "bakery-trailer/condensed-word-slams/clip-031-032.2s.mp4",
+   "bakery-trailer/condensed-word-slams/clip-038-040.2s.mp4",
+   "bakery-trailer/condensed-word-slams/frame-004.1s.jpg",
+   "bakery-trailer/condensed-word-slams/frame-005.05s.jpg",
+   "bakery-trailer/condensed-word-slams/frame-006.55s.jpg",
+   "bakery-trailer/condensed-word-slams/frame-031.1s.jpg",
+   "bakery-trailer/condensed-word-slams/frame-031.7s.jpg",
+   "bakery-trailer/condensed-word-slams/frame-038.1s.jpg",
+   "bakery-trailer/condensed-word-slams/frame-039.1s.jpg"
   ]
  },
  {
-  "technique": "Stars arriving",
-  "atlas_card": "T-FILM-STARS-ARRIVE",
-  "film": "Plein Air",
-  "watch": "https://www.youtube.com/watch?v=24DY0Gz3CDU&t=128s",
-  "pitch": "Each star gets its own random birth time over a 7.5 s span, so a few appear, then more, until the sky is full.",
+  "technique": "Ticker band",
+  "atlas_card": "T-FILM-TICKER-BAND",
+  "film": "Bakery site trailer",
+  "how": "new card from our film",
+  "watch": "https://eatlalascakes.com/#trailer",
+  "pitch": "A 76 px band repeats one line with star separators and slides it left at 260 px per second, seamlessly.",
   "files": [
-   "plein-air/stars-arrive/clip-128-137s.mp4",
-   "plein-air/stars-arrive/frame-129.0s.jpg",
-   "plein-air/stars-arrive/frame-131.0s.jpg",
-   "plein-air/stars-arrive/frame-135.0s.jpg"
+   "bakery-trailer/ticker-band/clip-004.5-006.5s.mp4",
+   "bakery-trailer/ticker-band/frame-004.6s.jpg",
+   "bakery-trailer/ticker-band/frame-006.3s.jpg",
+   "bakery-trailer/ticker-band/frame-008.3s.jpg"
   ]
  },
  {
-  "technique": "Warm window glow",
-  "atlas_card": "T-FILM-WARM-WINDOW",
-  "film": "Plein Air",
-  "watch": "https://www.youtube.com/watch?v=24DY0Gz3CDU&t=130s",
-  "pitch": "A single orange window and a warm pool on the snow, in a scene painted only in blues and violets.",
+  "technique": "Slats fall wipe",
+  "atlas_card": "T-FILM-SLATS-FALL-WIPE",
+  "film": "Bakery site trailer",
+  "how": "new card from our film",
+  "watch": "https://eatlalascakes.com/#trailer",
+  "pitch": "Eight bars fall from the top edge, each starting 0.035 s after the one before; the last lands as the next scene begins.",
   "files": [
-   "plein-air/warm-window/clip-126-134s.mp4",
-   "plein-air/warm-window/frame-114.0s.jpg",
-   "plein-air/warm-window/frame-132.0s.jpg"
+   "bakery-trailer/slats-fall-wipe/clip-009-010.4s.mp4",
+   "bakery-trailer/slats-fall-wipe/frame-009.6s.jpg",
+   "bakery-trailer/slats-fall-wipe/frame-009.73s.jpg",
+   "bakery-trailer/slats-fall-wipe/frame-009.87s.jpg"
   ]
  },
  {
-  "technique": "Keyed flythrough",
-  "atlas_card": "T-FILM-KEYED-FLYTHROUGH",
-  "film": "Plein Air",
-  "watch": "https://www.youtube.com/watch?v=24DY0Gz3CDU&t=88s",
-  "pitch": "Each shot lists a few timed keys of position, look-at and lens; smooth curves through them make a slow, steady flight.",
+  "technique": "Arch portrait rise",
+  "atlas_card": "T-FILM-ARCH-PORTRAIT-RISE",
+  "film": "Bakery site trailer",
+  "how": "new card from our film",
+  "watch": "https://eatlalascakes.com/#trailer",
+  "pitch": "An arch-topped frame rises into place, tilts 2 degrees, zooms 6 percent a second, and swaps photos in a growing circle.",
   "files": [
-   "plein-air/keyed-flythrough/clip-016-022s.mp4",
-   "plein-air/keyed-flythrough/clip-088-094s.mp4",
-   "plein-air/keyed-flythrough/frame-018.0s.jpg",
-   "plein-air/keyed-flythrough/frame-090.0s.jpg",
-   "plein-air/keyed-flythrough/frame-150.0s.jpg"
+   "bakery-trailer/arch-portrairise/clip-010-014.4s.mp4",
+   "bakery-trailer/arch-portrairise/frame-010.1s.jpg",
+   "bakery-trailer/arch-portrairise/frame-010.45s.jpg",
+   "bakery-trailer/arch-portrairise/frame-011.5s.jpg",
+   "bakery-trailer/arch-portrairise/frame-012.1s.jpg",
+   "bakery-trailer/arch-portrairise/frame-014.15s.jpg"
   ]
  },
  {
-  "technique": "Hard dip, slow rise",
-  "atlas_card": "T-FILM-FADE-DIP",
-  "film": "Plein Air",
-  "watch": "https://www.youtube.com/watch?v=24DY0Gz3CDU&t=111s",
-  "pitch": "A 0.05 s drop to black, 0.8 s of black, and a 2.7 s rise: a chapter break inside one film.",
+  "technique": "Count-up flip",
+  "atlas_card": "T-FILM-COUNT-UP-FLIP",
+  "film": "Bakery site trailer",
+  "how": "new card from our film",
+  "watch": "https://eatlalascakes.com/#trailer",
+  "pitch": "A radial dim comes up, a numeral counts to 58 and slows into it, then squashes to a line and opens as 7, with its label.",
   "files": [
-   "plein-air/fade-dip/clip-110.5-116.5s.mp4",
-   "plein-air/fade-dip/frame-111.5s.jpg",
-   "plein-air/fade-dip/frame-112.5s.jpg",
-   "plein-air/fade-dip/frame-114.0s.jpg",
-   "plein-air/fade-dip/frame-115.5s.jpg"
+   "bakery-trailer/counup-flip/clip-019.2-021.9s.mp4",
+   "bakery-trailer/counup-flip/frame-019.6s.jpg",
+   "bakery-trailer/counup-flip/frame-020.4s.jpg",
+   "bakery-trailer/counup-flip/frame-021.5s.jpg",
+   "bakery-trailer/counup-flip/frame-021.77s.jpg"
   ]
  },
  {
-  "technique": "Hex mosaic wipe",
-  "atlas_card": "T-FILM-HEX-MOSAIC-WIPE",
-  "film": "CaffoClaw sizzle reel",
-  "watch": "https://www.youtube.com/watch?v=kytfI1yn4P0&t=41s",
-  "pitch": "Hexagon cells open in a wave across the frame, each a little out of order, each rim glowing gold as it opens.",
+  "technique": "Elastic badge flood",
+  "atlas_card": "T-FILM-ELASTIC-BADGE-FLOOD",
+  "film": "Bakery site trailer",
+  "how": "new card from our film",
+  "watch": "https://eatlalascakes.com/#trailer",
+  "pitch": "A round badge springs on past full size and settles; later it grows, slowly then all at once, to cover the frame.",
   "files": [
-   "sizzle-reel/hex-mosaic-wipe/clip-041-043s.mp4",
-   "sizzle-reel/hex-mosaic-wipe/frame-041.75s.jpg",
-   "sizzle-reel/hex-mosaic-wipe/frame-041.9s.jpg"
-  ]
- },
- {
-  "technique": "Slice slide",
-  "atlas_card": "T-FILM-SLICE-SLIDE",
-  "film": "CaffoClaw sizzle reel",
-  "watch": "https://www.youtube.com/watch?v=kytfI1yn4P0&t=15s",
-  "pitch": "The old picture splits into nine bands that slide out left and right in turn, each a little late, revealing the new one.",
-  "files": [
-   "sizzle-reel/slice-slide/clip-015.2-017s.mp4",
-   "sizzle-reel/slice-slide/frame-015.97s.jpg",
-   "sizzle-reel/slice-slide/frame-016.1s.jpg"
-  ]
- },
- {
-  "technique": "Blinds flip",
-  "atlas_card": "T-FILM-BLINDS-FLIP",
-  "film": "CaffoClaw sizzle reel",
-  "watch": "https://www.youtube.com/watch?v=kytfI1yn4P0&t=20s",
-  "pitch": "Fourteen vertical strips turn over left to right like blinds, darkening as they turn, to show the next shot.",
-  "files": [
-   "sizzle-reel/blinds-flip/clip-020-021.8s.mp4",
-   "sizzle-reel/blinds-flip/frame-020.77s.jpg",
-   "sizzle-reel/blinds-flip/frame-020.83s.jpg"
-  ]
- },
- {
-  "technique": "Diamond window",
-  "atlas_card": "T-FILM-DIAMOND-WINDOW",
-  "film": "CaffoClaw sizzle reel",
-  "watch": "https://www.youtube.com/watch?v=kytfI1yn4P0&t=25s",
-  "pitch": "A diamond, the brand's shape, opens from the centre with a gold glow on its edge and shows the next shot inside.",
-  "files": [
-   "sizzle-reel/diamond-window/clip-024.8-026.6s.mp4",
-   "sizzle-reel/diamond-window/frame-025.52s.jpg",
-   "sizzle-reel/diamond-window/frame-025.65s.jpg"
-  ]
- },
- {
-  "technique": "Whip push",
-  "atlas_card": "T-FILM-WHIP-PUSH",
-  "film": "CaffoClaw sizzle reel",
-  "watch": "https://www.youtube.com/watch?v=kytfI1yn4P0&t=30s",
-  "pitch": "Old and new pictures slide across together with a smoothstep, heavily motion blurred, so the new shot arrives moving.",
-  "files": [
-   "sizzle-reel/whip-push/clip-029.7-031.3s.mp4",
-   "sizzle-reel/whip-push/frame-030.42s.jpg",
-   "sizzle-reel/whip-push/frame-030.48s.jpg"
-  ]
- },
- {
-  "technique": "Zoom-through",
-  "atlas_card": "T-FILM-ZOOM-THROUGH",
-  "film": "CaffoClaw sizzle reel",
-  "watch": "https://www.youtube.com/watch?v=kytfI1yn4P0&t=36s",
-  "pitch": "The old picture is magnified with a radial blur while the new one grows from small in the centre; they cross halfway.",
-  "files": [
-   "sizzle-reel/zoom-through/clip-035.3-037s.mp4",
-   "sizzle-reel/zoom-through/frame-036.13s.jpg",
-   "sizzle-reel/zoom-through/frame-036.2s.jpg"
-  ]
- },
- {
-  "technique": "Shape to logo handoff",
-  "atlas_card": "T-FILM-SHAPE-TO-LOGO",
-  "film": "CaffoClaw site trailer",
-  "watch": "https://caffoclaw.com/",
-  "pitch": "A gold diamond closes on a wall of clips and lands exactly on the logo's diamond, which then takes over the line.",
-  "files": [
-   "site-trailer/shape-to-logo/clip-007.3-010.3s.mp4",
-   "site-trailer/shape-to-logo/frame-007.6s.jpg",
-   "site-trailer/shape-to-logo/frame-007.9s.jpg",
-   "site-trailer/shape-to-logo/frame-008.2s.jpg",
-   "site-trailer/shape-to-logo/frame-008.5s.jpg"
-  ]
- },
- {
-  "technique": "Logo draws itself",
-  "atlas_card": "T-FILM-LOGO-SELF-DRAW",
-  "film": "CaffoClaw site trailer",
-  "watch": "https://caffoclaw.com/",
-  "pitch": "Each stroke of the mark is drawn on by its own progress value, in order, and the final dot pops in on a spring.",
-  "files": [
-   "site-trailer/logo-self-draw/clip-008-010.6s.mp4",
-   "site-trailer/logo-self-draw/frame-008.6s.jpg",
-   "site-trailer/logo-self-draw/frame-009.1s.jpg",
-   "site-trailer/logo-self-draw/frame-009.6s.jpg",
-   "site-trailer/logo-self-draw/frame-010.2s.jpg"
-  ]
- },
- {
-  "technique": "Centre collapse cut",
-  "atlas_card": "T-FILM-CENTRE-COLLAPSE-CUT",
-  "film": "CaffoClaw site trailer",
-  "watch": "https://caffoclaw.com/",
-  "pitch": "The old picture accelerates into the centre with inward streaks and a gold rim while the new one eases in from 1.12x.",
-  "files": [
-   "site-trailer/centre-collapse-cut/clip-022.5-025.8s.mp4",
-   "site-trailer/centre-collapse-cut/frame-022.95s.jpg",
-   "site-trailer/centre-collapse-cut/frame-023.0s.jpg",
-   "site-trailer/centre-collapse-cut/frame-023.97s.jpg"
-  ]
- },
- {
-  "technique": "Freeze, punch, ring",
-  "atlas_card": "T-FILM-FREEZE-PUNCH-RING",
-  "film": "CaffoClaw site trailer",
-  "watch": "https://caffoclaw.com/",
-  "pitch": "Footage freezes on its hit frame, punches in 2.2x with a contracting gold ring, holds 0.5 s and resumes at 1.6x.",
-  "files": [
-   "site-trailer/freeze-punch-ring/clip-025.8-027.3s.mp4",
-   "site-trailer/freeze-punch-ring/frame-026.1s.jpg",
-   "site-trailer/freeze-punch-ring/frame-026.25s.jpg",
-   "site-trailer/freeze-punch-ring/frame-026.5s.jpg",
-   "site-trailer/freeze-punch-ring/frame-026.9s.jpg"
-  ]
- },
- {
-  "technique": "End card in steps",
-  "atlas_card": "T-FILM-END-CARD-STEPS",
-  "film": "CaffoClaw site trailer",
-  "watch": "https://caffoclaw.com/",
-  "pitch": "Under the logo, three lines arrive 0.2 s apart, each scaling down from 1.35x and settling in 0.3 s.",
-  "files": [
-   "site-trailer/end-card-steps/clip-031.4-034.4s.mp4",
-   "site-trailer/end-card-steps/frame-031.95s.jpg",
-   "site-trailer/end-card-steps/frame-032.15s.jpg",
-   "site-trailer/end-card-steps/frame-032.35s.jpg",
-   "site-trailer/end-card-steps/frame-033.2s.jpg"
+   "bakery-trailer/elastic-badge-flood/clip-032.1-035.2s.mp4",
+   "bakery-trailer/elastic-badge-flood/frame-032.4s.jpg",
+   "bakery-trailer/elastic-badge-flood/frame-033.0s.jpg",
+   "bakery-trailer/elastic-badge-flood/frame-034.9s.jpg",
+   "bakery-trailer/elastic-badge-flood/frame-035.0s.jpg",
+   "bakery-trailer/elastic-badge-flood/clip-stamp-crop-012.5-014s.mp4",
+   "bakery-trailer/elastic-badge-flood/frame-stamp-crop-12.65.jpg",
+   "bakery-trailer/elastic-badge-flood/frame-stamp-crop-12.8.jpg",
+   "bakery-trailer/elastic-badge-flood/frame-stamp-crop-13.3.jpg"
   ]
  },
  {
   "technique": "Letter drop with tilt",
   "atlas_card": "T-FILM-LETTER-DROP-TILT",
   "film": "Bakery site trailer",
+  "how": "new card from our film",
   "watch": "https://eatlalascakes.com/#trailer",
   "pitch": "Letters fall in 0.12 s apart, overshoot on a back ease and straighten from a tilt that alternates side.",
   "files": [
@@ -251,6 +147,7 @@
   "technique": "Photo iris burst",
   "atlas_card": "T-FILM-PHOTO-IRIS-BURST",
   "film": "Bakery site trailer",
+  "how": "new card from our film",
   "watch": "https://eatlalascakes.com/#trailer",
   "pitch": "A circle of photo grows from inside the title, the photo zooming out and turning in it, behind a pale ring.",
   "files": [
@@ -264,6 +161,7 @@
   "technique": "Clock sweep reveal",
   "atlas_card": "T-FILM-CLOCK-SWEEP-REVEAL",
   "film": "Bakery site trailer",
+  "how": "new card from our film",
   "watch": "https://eatlalascakes.com/#trailer",
   "pitch": "Every half second the next photo sweeps in like a clock hand, a white spoke on its edge, over the last.",
   "files": [
@@ -278,6 +176,7 @@
   "technique": "Rotated mosaic wall",
   "atlas_card": "T-FILM-ROTATED-MOSAIC-WALL",
   "film": "Bakery site trailer",
+  "how": "new card from our film",
   "watch": "https://eatlalascakes.com/#trailer",
   "pitch": "Start inside one photo, pull back to a wall of tiles tilted 10 degrees, then scroll columns opposite ways.",
   "files": [
@@ -291,19 +190,21 @@
   "technique": "Slanted panel wipe",
   "atlas_card": "T-FILM-SLANT-PANEL-WIPE",
   "film": "Bakery site trailer",
+  "how": "new card from our film",
   "watch": "https://eatlalascakes.com/#trailer",
   "pitch": "Each new full-screen panel sweeps in from the right behind a leaning edge with a thick white line, in 0.36 s.",
   "files": [
-   "bakery-trailer/slant-panel-wipe/clip-024.8-027.3s.mp4",
-   "bakery-trailer/slant-panel-wipe/frame-025.03s.jpg",
-   "bakery-trailer/slant-panel-wipe/frame-025.1s.jpg",
-   "bakery-trailer/slant-panel-wipe/frame-026.07s.jpg"
+   "bakery-trailer/slanpanel-wipe/clip-024.8-027.3s.mp4",
+   "bakery-trailer/slanpanel-wipe/frame-025.03s.jpg",
+   "bakery-trailer/slanpanel-wipe/frame-025.1s.jpg",
+   "bakery-trailer/slanpanel-wipe/frame-026.07s.jpg"
   ]
  },
  {
   "technique": "Polaroid stack",
   "atlas_card": "T-FILM-POLAROID-STACK",
   "film": "Bakery site trailer",
+  "how": "new card from our film",
   "watch": "https://eatlalascakes.com/#trailer",
   "pitch": "Three bordered prints fly in 0.07 s apart and turn from a steep angle to a slight tilt with overshoot.",
   "files": [
@@ -317,6 +218,7 @@
   "technique": "Photo kaleidoscope",
   "atlas_card": "T-FILM-PHOTO-KALEIDOSCOPE",
   "film": "Bakery site trailer",
+  "how": "new card from our film",
   "watch": "https://eatlalascakes.com/#trailer",
   "pitch": "A photo cut into 12 mirrored wedges spins and breathes; a second photo fades in spinning the other way.",
   "files": [
@@ -330,14 +232,1033 @@
   "technique": "Wedge split reveal",
   "atlas_card": "T-FILM-WEDGE-SPLIT-REVEAL",
   "film": "Bakery site trailer",
+  "how": "new card from our film",
   "watch": "https://eatlalascakes.com/#trailer",
   "pitch": "A round cake pops in, slice lines appear, and its eight wedges fly outward spinning, and the logo card follows.",
   "files": [
-   "bakery-trailer/wedge-split-reveal/clip-043.2-044.6s.mp4",
-   "bakery-trailer/wedge-split-reveal/frame-043.6s.jpg",
-   "bakery-trailer/wedge-split-reveal/frame-043.83s.jpg",
-   "bakery-trailer/wedge-split-reveal/frame-043.9s.jpg",
-   "bakery-trailer/wedge-split-reveal/frame-044.1s.jpg"
+   "bakery-trailer/wedge-splireveal/clip-043.2-044.6s.mp4",
+   "bakery-trailer/wedge-splireveal/frame-043.6s.jpg",
+   "bakery-trailer/wedge-splireveal/frame-043.83s.jpg",
+   "bakery-trailer/wedge-splireveal/frame-043.9s.jpg",
+   "bakery-trailer/wedge-splireveal/frame-044.1s.jpg"
+  ]
+ },
+ {
+  "technique": "Duck under narration",
+  "atlas_card": "T-FILM-DUCK-UNDER-NARRATION",
+  "film": "Plein Air",
+  "how": "new card from our film",
+  "watch": "https://www.youtube.com/watch?v=24DY0Gz3CDU",
+  "pitch": "Each narration line gets its own duck depth, 6 to 14 dB, from how loud the music and the voice are there.",
+  "files": [
+   "plein-air/duck-under-narration/clip-063-072.5s.mp4",
+   "plein-air/duck-under-narration/duck-gain-62-92s.png",
+   "plein-air/duck-under-narration/frame-066.0s.jpg"
+  ]
+ },
+ {
+  "technique": "Held end card",
+  "atlas_card": "T-FILM-HELD-END-CARD",
+  "film": "Plein Air",
+  "how": "new card from our film",
+  "watch": "https://www.youtube.com/watch?v=24DY0Gz3CDU",
+  "pitch": "A 6.5 s card of four centred lines fades in over 1.2 s together, holds 3.9 s and fades out over 1.4 s.",
+  "files": [
+   "plein-air/held-end-card/clip-196-203s.mp4",
+   "plein-air/held-end-card/frame-196.9s.jpg",
+   "plein-air/held-end-card/frame-199.0s.jpg",
+   "plein-air/held-end-card/frame-202.2s.jpg"
+  ]
+ },
+ {
+  "technique": "Dolly zoom reveal",
+  "atlas_card": "T-FILM-DOLLY-ZOOM-REVEAL",
+  "film": "Plein Air",
+  "how": "new card from our film",
+  "watch": "https://www.youtube.com/watch?v=24DY0Gz3CDU&t=129s",
+  "pitch": "Dolly in and widen the lens together: the foreground rushes past while the far mountains shrink, then hold.",
+  "files": [
+   "plein-air/dolly-zoom-reveal/clip-129-141.5s.mp4",
+   "plein-air/dolly-zoom-reveal/frame-129.0s.jpg",
+   "plein-air/dolly-zoom-reveal/frame-133.0s.jpg",
+   "plein-air/dolly-zoom-reveal/frame-137.0s.jpg",
+   "plein-air/dolly-zoom-reveal/frame-141.0s.jpg"
+  ]
+ },
+ {
+  "technique": "Brush band wipe",
+  "atlas_card": "T-FILM-BRUSH-BAND-WIPE",
+  "film": "Plein Air",
+  "how": "new card from our film",
+  "watch": "https://www.youtube.com/watch?v=24DY0Gz3CDU&t=36s",
+  "pitch": "The next shot is painted on in seven horizontal bands with streaky leading edges that start at different times.",
+  "files": [
+   "plein-air/brush-band-wipe/clip-035.5-038s.mp4",
+   "plein-air/brush-band-wipe/clip-175-177.5s.mp4",
+   "plein-air/brush-band-wipe/frame-036.5s.jpg",
+   "plein-air/brush-band-wipe/frame-176.0s.jpg"
+  ]
+ },
+ {
+  "technique": "Aurora curtains",
+  "atlas_card": "T-FILM-AURORA-CURTAINS",
+  "film": "Plein Air",
+  "how": "new card from our film",
+  "watch": "https://www.youtube.com/watch?v=24DY0Gz3CDU&t=140s",
+  "pitch": "Two curtains of glowing strokes are born outward from a point and bottom-up, then sway slowly over the night sky.",
+  "files": [
+   "plein-air/aurora-curtains/clip-140.5-152.5s.mp4",
+   "plein-air/aurora-curtains/frame-141.5s.jpg",
+   "plein-air/aurora-curtains/frame-143.5s.jpg",
+   "plein-air/aurora-curtains/frame-152.0s.jpg"
+  ]
+ },
+ {
+  "technique": "Stars arriving",
+  "atlas_card": "T-FILM-STARS-ARRIVE",
+  "film": "Plein Air",
+  "how": "new card from our film",
+  "watch": "https://www.youtube.com/watch?v=24DY0Gz3CDU&t=128s",
+  "pitch": "Each star gets its own random birth time over a 7.5 s span, so a few appear, then more, until the sky is full.",
+  "files": [
+   "plein-air/stars-arrive/clip-128-137s.mp4",
+   "plein-air/stars-arrive/frame-129.0s.jpg",
+   "plein-air/stars-arrive/frame-131.0s.jpg",
+   "plein-air/stars-arrive/frame-135.0s.jpg"
+  ]
+ },
+ {
+  "technique": "Warm window glow",
+  "atlas_card": "T-FILM-WARM-WINDOW",
+  "film": "Plein Air",
+  "how": "new card from our film",
+  "watch": "https://www.youtube.com/watch?v=24DY0Gz3CDU&t=130s",
+  "pitch": "A single orange window and a warm pool on the snow, in a scene painted only in blues and violets.",
+  "files": [
+   "plein-air/warm-window/clip-126-134s.mp4",
+   "plein-air/warm-window/frame-114.0s.jpg",
+   "plein-air/warm-window/frame-132.0s.jpg"
+  ]
+ },
+ {
+  "technique": "Keyed flythrough",
+  "atlas_card": "T-FILM-KEYED-FLYTHROUGH",
+  "film": "Plein Air",
+  "how": "new card from our film",
+  "watch": "https://www.youtube.com/watch?v=24DY0Gz3CDU&t=88s",
+  "pitch": "Each shot lists a few timed keys of position, look-at and lens; smooth curves through them make a slow, steady flight.",
+  "files": [
+   "plein-air/keyed-flythrough/clip-016-022s.mp4",
+   "plein-air/keyed-flythrough/clip-088-094s.mp4",
+   "plein-air/keyed-flythrough/frame-018.0s.jpg",
+   "plein-air/keyed-flythrough/frame-090.0s.jpg",
+   "plein-air/keyed-flythrough/frame-150.0s.jpg"
+  ]
+ },
+ {
+  "technique": "Hard dip, slow rise",
+  "atlas_card": "T-FILM-FADE-DIP",
+  "film": "Plein Air",
+  "how": "new card from our film",
+  "watch": "https://www.youtube.com/watch?v=24DY0Gz3CDU&t=111s",
+  "pitch": "A 0.05 s drop to black, 0.8 s of black, and a 2.7 s rise: a chapter break inside one film.",
+  "files": [
+   "plein-air/fade-dip/clip-110.5-116.5s.mp4",
+   "plein-air/fade-dip/frame-111.5s.jpg",
+   "plein-air/fade-dip/frame-112.5s.jpg",
+   "plein-air/fade-dip/frame-114.0s.jpg",
+   "plein-air/fade-dip/frame-115.5s.jpg"
+  ]
+ },
+ {
+  "technique": "Logo ripple rings",
+  "atlas_card": "T-FILM-LOGO-RIPPLE",
+  "film": "CaffoClaw site trailer",
+  "how": "new card from our film",
+  "watch": "https://caffoclaw.com/",
+  "pitch": "Two thin outlines grow from the mark to the frame edge and fade, 0.08 s apart, as its centre dot springs in.",
+  "files": [
+   "site-trailer/logo-ripple/clip-009.8-011.6s.mp4",
+   "site-trailer/logo-ripple/frame-010.0s.jpg",
+   "site-trailer/logo-ripple/frame-010.3s.jpg",
+   "site-trailer/logo-ripple/frame-010.7s.jpg",
+   "site-trailer/logo-ripple/frame-011.2s.jpg"
+  ]
+ },
+ {
+  "technique": "Depth site boxes",
+  "atlas_card": "T-FILM-DEPTH-SITE-BOXES",
+  "film": "CaffoClaw site trailer",
+  "how": "new card from our film",
+  "watch": "https://caffoclaw.com/",
+  "pitch": "Seven browser windows fly in from the edges and each scrolls its full page, starting apart and all ending on one beat.",
+  "files": [
+   "site-trailer/depth-site-boxes/clip-011.9-016s.mp4",
+   "site-trailer/depth-site-boxes/frame-012.3s.jpg",
+   "site-trailer/depth-site-boxes/frame-013.4s.jpg",
+   "site-trailer/depth-site-boxes/frame-014.6s.jpg",
+   "site-trailer/depth-site-boxes/frame-015.7s.jpg"
+  ]
+ },
+ {
+  "technique": "Mixed-aspect cluster",
+  "atlas_card": "T-FILM-MIXED-ASPECT-CLUSTER",
+  "film": "CaffoClaw site trailer",
+  "how": "new card from our film",
+  "watch": "https://caffoclaw.com/",
+  "pitch": "Four clips of different shapes fly in from four edges on beats and settle, with a small wobble, into one block.",
+  "files": [
+   "site-trailer/mixed-aspeccluster/clip-016-019.2s.mp4",
+   "site-trailer/mixed-aspeccluster/frame-016.3s.jpg",
+   "site-trailer/mixed-aspeccluster/frame-016.7s.jpg",
+   "site-trailer/mixed-aspeccluster/frame-017.2s.jpg",
+   "site-trailer/mixed-aspeccluster/frame-018.45s.jpg"
+  ]
+ },
+ {
+  "technique": "Slow push on footage",
+  "atlas_card": "T-FILM-SLOW-PUSH-FOOTAGE",
+  "film": "CaffoClaw site trailer",
+  "how": "new card from our film",
+  "watch": "https://caffoclaw.com/",
+  "pitch": "A clip scales 1.00 to 1.04 over its shot on a sine ease; a clamp keeps every edge covered, even with a roll.",
+  "files": [
+   "site-trailer/slow-push-footage/clip-005-006s.mp4",
+   "site-trailer/slow-push-footage/clip-022-023s.mp4",
+   "site-trailer/slow-push-footage/frame-005.05s.jpg",
+   "site-trailer/slow-push-footage/frame-005.5s.jpg",
+   "site-trailer/slow-push-footage/frame-022.1s.jpg",
+   "site-trailer/slow-push-footage/frame-022.9s.jpg"
+  ]
+ },
+ {
+  "technique": "Shape to logo handoff",
+  "atlas_card": "T-FILM-SHAPE-TO-LOGO",
+  "film": "CaffoClaw site trailer",
+  "how": "new card from our film",
+  "watch": "https://caffoclaw.com/",
+  "pitch": "A gold diamond closes on a wall of clips and lands exactly on the logo's diamond, which then takes over the line.",
+  "files": [
+   "site-trailer/shape-to-logo/clip-007.3-010.3s.mp4",
+   "site-trailer/shape-to-logo/frame-007.6s.jpg",
+   "site-trailer/shape-to-logo/frame-007.9s.jpg",
+   "site-trailer/shape-to-logo/frame-008.2s.jpg",
+   "site-trailer/shape-to-logo/frame-008.5s.jpg"
+  ]
+ },
+ {
+  "technique": "Logo draws itself",
+  "atlas_card": "T-FILM-LOGO-SELF-DRAW",
+  "film": "CaffoClaw site trailer",
+  "how": "new card from our film",
+  "watch": "https://caffoclaw.com/",
+  "pitch": "Each stroke of the mark is drawn on by its own progress value, in order, and the final dot pops in on a spring.",
+  "files": [
+   "site-trailer/logo-self-draw/clip-008-010.6s.mp4",
+   "site-trailer/logo-self-draw/frame-008.6s.jpg",
+   "site-trailer/logo-self-draw/frame-009.1s.jpg",
+   "site-trailer/logo-self-draw/frame-009.6s.jpg",
+   "site-trailer/logo-self-draw/frame-010.2s.jpg"
+  ]
+ },
+ {
+  "technique": "Centre collapse cut",
+  "atlas_card": "T-FILM-CENTRE-COLLAPSE-CUT",
+  "film": "CaffoClaw site trailer",
+  "how": "new card from our film",
+  "watch": "https://caffoclaw.com/",
+  "pitch": "The old picture accelerates into the centre with inward streaks and a gold rim while the new one eases in from 1.12x.",
+  "files": [
+   "site-trailer/centre-collapse-cut/clip-022.5-025.8s.mp4",
+   "site-trailer/centre-collapse-cut/frame-022.95s.jpg",
+   "site-trailer/centre-collapse-cut/frame-023.0s.jpg",
+   "site-trailer/centre-collapse-cut/frame-023.97s.jpg"
+  ]
+ },
+ {
+  "technique": "Freeze, punch, ring",
+  "atlas_card": "T-FILM-FREEZE-PUNCH-RING",
+  "film": "CaffoClaw site trailer",
+  "how": "new card from our film",
+  "watch": "https://caffoclaw.com/",
+  "pitch": "Footage freezes on its hit frame, punches in 2.2x with a contracting gold ring, holds 0.5 s and resumes at 1.6x.",
+  "files": [
+   "site-trailer/freeze-punch-ring/clip-025.8-027.3s.mp4",
+   "site-trailer/freeze-punch-ring/frame-026.1s.jpg",
+   "site-trailer/freeze-punch-ring/frame-026.25s.jpg",
+   "site-trailer/freeze-punch-ring/frame-026.5s.jpg",
+   "site-trailer/freeze-punch-ring/frame-026.9s.jpg"
+  ]
+ },
+ {
+  "technique": "End card in steps",
+  "atlas_card": "T-FILM-END-CARD-STEPS",
+  "film": "CaffoClaw site trailer",
+  "how": "new card from our film",
+  "watch": "https://caffoclaw.com/",
+  "pitch": "Under the logo, three lines arrive 0.2 s apart, each scaling down from 1.35x and settling in 0.3 s.",
+  "files": [
+   "site-trailer/end-card-steps/clip-031.4-034.4s.mp4",
+   "site-trailer/end-card-steps/frame-031.95s.jpg",
+   "site-trailer/end-card-steps/frame-032.15s.jpg",
+   "site-trailer/end-card-steps/frame-032.35s.jpg",
+   "site-trailer/end-card-steps/frame-033.2s.jpg"
+  ]
+ },
+ {
+  "technique": "Lens slam",
+  "atlas_card": "T-FILM-LENS-SLAM-TYPE",
+  "film": "CaffoClaw sizzle reel",
+  "how": "new card from our film",
+  "watch": "https://www.youtube.com/watch?v=kytfI1yn4P0&t=14s",
+  "pitch": "Each letter flies in from in front of the camera, oversized and slightly tilted, and settles with a small bounce.",
+  "files": [
+   "sizzle-reel/lens-slam-type/clip-013.9-015.9s.mp4",
+   "sizzle-reel/lens-slam-type/frame-014.2s.jpg",
+   "sizzle-reel/lens-slam-type/frame-014.3s.jpg",
+   "sizzle-reel/lens-slam-type/frame-015.3s.jpg"
+  ]
+ },
+ {
+  "technique": "Word lift",
+  "atlas_card": "T-FILM-TAGLINE-LIFT",
+  "film": "CaffoClaw sizzle reel",
+  "how": "new card from our film",
+  "watch": "https://www.youtube.com/watch?v=kytfI1yn4P0&t=32s",
+  "pitch": "Words of a quiet line fade up one after another while rising 26 px, so a long tagline reads as it arrives.",
+  "files": [
+   "sizzle-reel/tagline-lift/clip-032-033.4s.mp4",
+   "sizzle-reel/tagline-lift/frame-032.45s.jpg",
+   "sizzle-reel/tagline-lift/frame-032.75s.jpg"
+  ]
+ },
+ {
+  "technique": "Tear-away",
+  "atlas_card": "T-FILM-CAPTION-TEAR-AWAY",
+  "film": "CaffoClaw sizzle reel",
+  "how": "new card from our film",
+  "watch": "https://www.youtube.com/watch?v=kytfI1yn4P0&t=1s",
+  "pitch": "In the last 0.3 s of a shot the caption letters scatter outward, spinning and fading, under a shake and glitch bands.",
+  "files": [
+   "sizzle-reel/caption-tear-away/clip-001.3-002s.mp4",
+   "sizzle-reel/caption-tear-away/frame-001.75s.jpg",
+   "sizzle-reel/caption-tear-away/frame-001.85s.jpg"
+  ]
+ },
+ {
+  "technique": "Projected frame",
+  "atlas_card": "T-FILM-SEPIA-PROJECTOR-FRAME",
+  "film": "CaffoClaw sizzle reel",
+  "how": "new card from our film",
+  "watch": "https://www.youtube.com/watch?v=kytfI1yn4P0&t=0s",
+  "pitch": "A camera clip sits in a rounded frame graded to a warm brown-and-cream duotone, with a faint glow and a slow push.",
+  "files": [
+   "sizzle-reel/sepia-projector-frame/clip-000-001.9s.mp4",
+   "sizzle-reel/sepia-projector-frame/frame-000.6s.jpg",
+   "sizzle-reel/sepia-projector-frame/frame-001.2s.jpg"
+  ]
+ },
+ {
+  "technique": "Logo to masthead",
+  "atlas_card": "T-FILM-LOGO-TO-MASTHEAD",
+  "film": "CaffoClaw sizzle reel",
+  "how": "new card from our film",
+  "watch": "https://www.youtube.com/watch?v=kytfI1yn4P0&t=5s",
+  "pitch": "The centred mark shrinks to 46 px and slides to the top-left corner, where the page's masthead mark takes over.",
+  "files": [
+   "sizzle-reel/logo-to-masthead/clip-005.2-006.3s.mp4",
+   "sizzle-reel/logo-to-masthead/frame-005.55s.jpg",
+   "sizzle-reel/logo-to-masthead/frame-005.65s.jpg",
+   "sizzle-reel/logo-to-masthead/frame-005.85s.jpg"
+  ]
+ },
+ {
+  "technique": "Hero wipe-open",
+  "atlas_card": "T-FILM-HERO-WIPE-OPEN",
+  "film": "CaffoClaw sizzle reel",
+  "how": "new card from our film",
+  "watch": "https://www.youtube.com/watch?v=kytfI1yn4P0&t=5s",
+  "pitch": "A full-height picture is revealed from its right edge as a left-to-right dark gradient fades in behind the headline.",
+  "files": [
+   "sizzle-reel/hero-wipe-open/clip-005.7-006.6s.mp4",
+   "sizzle-reel/hero-wipe-open/frame-005.8s.jpg",
+   "sizzle-reel/hero-wipe-open/frame-005.9s.jpg"
+  ]
+ },
+ {
+  "technique": "Full-stop iris",
+  "atlas_card": "T-FILM-FULL-STOP-IRIS",
+  "film": "CaffoClaw sizzle reel",
+  "how": "new card from our film",
+  "watch": "https://www.youtube.com/watch?v=kytfI1yn4P0&t=9s",
+  "pitch": "The camera drops into the dot of a full stop, which grows to fill the frame as six stills inside it switch faster.",
+  "files": [
+   "sizzle-reel/full-stop-iris/clip-009.4-011.7s.mp4",
+   "sizzle-reel/full-stop-iris/frame-010.8s.jpg",
+   "sizzle-reel/full-stop-iris/frame-011.1s.jpg",
+   "sizzle-reel/full-stop-iris/frame-011.25s.jpg"
+  ]
+ },
+ {
+  "technique": "Station whip",
+  "atlas_card": "T-FILM-STATION-WHIP-CAMERA",
+  "film": "CaffoClaw sizzle reel",
+  "how": "new card from our film",
+  "watch": "https://www.youtube.com/watch?v=kytfI1yn4P0&t=13s",
+  "pitch": "Two stations of a section sit apart in one 3D space and the camera whips across the gap under 12-sample blur.",
+  "files": [
+   "sizzle-reel/station-whip-camera/clip-013.4-014.4s.mp4",
+   "sizzle-reel/station-whip-camera/clip-046.5-047.6s.mp4",
+   "sizzle-reel/station-whip-camera/frame-013.85s.jpg",
+   "sizzle-reel/station-whip-camera/frame-013.95s.jpg",
+   "sizzle-reel/station-whip-camera/frame-047.05s.jpg"
+  ]
+ },
+ {
+  "technique": "Depth letters",
+  "atlas_card": "T-FILM-DEPTH-LETTERS",
+  "film": "CaffoClaw sizzle reel",
+  "how": "new card from our film",
+  "watch": "https://www.youtube.com/watch?v=kytfI1yn4P0&t=18s",
+  "pitch": "Each letter settles at its own distance from the lens, so a dolly through the word passes between them.",
+  "files": [
+   "sizzle-reel/depth-letters/clip-017.9-018.8s.mp4",
+   "sizzle-reel/depth-letters/frame-018.1s.jpg",
+   "sizzle-reel/depth-letters/frame-018.4s.jpg",
+   "sizzle-reel/depth-letters/frame-018.55s.jpg"
+  ]
+ },
+ {
+  "technique": "Shaped window",
+  "atlas_card": "T-FILM-SHAPED-FOOTAGE-WINDOW",
+  "film": "CaffoClaw sizzle reel",
+  "how": "new card from our film",
+  "watch": "https://www.youtube.com/watch?v=kytfI1yn4P0&t=11s",
+  "pitch": "A clip plays inside a hexagon, a round bubble or a round porthole, each with a sweeping border, ring or label.",
+  "files": [
+   "sizzle-reel/shaped-footage-window/clip-011.5-012.5s.mp4",
+   "sizzle-reel/shaped-footage-window/clip-037-038.6s.mp4",
+   "sizzle-reel/shaped-footage-window/frame-011.7s.jpg",
+   "sizzle-reel/shaped-footage-window/frame-012.1s.jpg",
+   "sizzle-reel/shaped-footage-window/frame-034.45s.jpg",
+   "sizzle-reel/shaped-footage-window/frame-037.6s.jpg",
+   "sizzle-reel/shaped-footage-window/frame-038.65s.jpg"
+  ]
+ },
+ {
+  "technique": "Count-up bars",
+  "atlas_card": "T-FILM-COUNT-UP-BARS",
+  "film": "CaffoClaw sizzle reel",
+  "how": "new card from our film",
+  "watch": "https://www.youtube.com/watch?v=kytfI1yn4P0&t=14s",
+  "pitch": "Numbers climb by eased digits while a bar or a ring fills to the same fraction, in staggered rows or one gauge.",
+  "files": [
+   "sizzle-reel/counup-bars/clip-014.4-016s.mp4",
+   "sizzle-reel/counup-bars/clip-019.2-020.9s.mp4",
+   "sizzle-reel/counup-bars/frame-014.8s.jpg",
+   "sizzle-reel/counup-bars/frame-015.1s.jpg",
+   "sizzle-reel/counup-bars/frame-019.7s.jpg",
+   "sizzle-reel/counup-bars/frame-020.1s.jpg",
+   "sizzle-reel/counup-bars/frame-020.6s.jpg"
+  ]
+ },
+ {
+  "technique": "Monster drop",
+  "atlas_card": "T-FILM-MONSTER-DROP-SQUASH",
+  "film": "CaffoClaw sizzle reel",
+  "how": "new card from our film",
+  "watch": "https://www.youtube.com/watch?v=kytfI1yn4P0&t=18s",
+  "pitch": "Two creature models fall 900 px, land on their own jump-landing clip and squash 18 percent for a moment.",
+  "files": [
+   "sizzle-reel/monster-drop-squash/clip-018.9-019.7s.mp4",
+   "sizzle-reel/monster-drop-squash/frame-019.07s.jpg",
+   "sizzle-reel/monster-drop-squash/frame-019.15s.jpg",
+   "sizzle-reel/monster-drop-squash/frame-019.38s.jpg"
+  ]
+ },
+ {
+  "technique": "Claw marks",
+  "atlas_card": "T-FILM-CLAW-SCRATCH",
+  "film": "CaffoClaw sizzle reel",
+  "how": "new card from our film",
+  "watch": "https://www.youtube.com/watch?v=kytfI1yn4P0&t=21s",
+  "pitch": "Three bright diagonal lines are drawn across a window in quick succession, then fade, as a title lands.",
+  "files": [
+   "sizzle-reel/claw-scratch/clip-021.1-022.2s.mp4",
+   "sizzle-reel/claw-scratch/frame-021.38s.jpg",
+   "sizzle-reel/claw-scratch/frame-021.6s.jpg"
+  ]
+ },
+ {
+  "technique": "Tilted card",
+  "atlas_card": "T-FILM-TILTED-CARD-SPRING",
+  "film": "CaffoClaw sizzle reel",
+  "how": "new card from our film",
+  "watch": "https://www.youtube.com/watch?v=kytfI1yn4P0&t=39s",
+  "pitch": "A picture card slides in from the right turned away from the camera, then eases to a slight yaw and settles.",
+  "files": [
+   "sizzle-reel/tilted-card-spring/clip-039.4-040.4s.mp4",
+   "sizzle-reel/tilted-card-spring/frame-039.7s.jpg",
+   "sizzle-reel/tilted-card-spring/frame-039.8s.jpg",
+   "sizzle-reel/tilted-card-spring/frame-026.6s.jpg"
+  ]
+ },
+ {
+  "technique": "Board steps",
+  "atlas_card": "T-FILM-BOARD-PIECES-STEP",
+  "film": "CaffoClaw sizzle reel",
+  "how": "new card from our film",
+  "watch": "https://www.youtube.com/watch?v=kytfI1yn4P0&t=28s",
+  "pitch": "Four round pieces pop onto a 7 x 7 grid and each hops four cells, one eased step per tick of 0.30 s in the reel.",
+  "files": [
+   "sizzle-reel/board-pieces-step/clip-028.9-030.2s.mp4",
+   "sizzle-reel/board-pieces-step/frame-029.3s.jpg",
+   "sizzle-reel/board-pieces-step/frame-029.6s.jpg"
+  ]
+ },
+ {
+  "technique": "Spoken captions",
+  "atlas_card": "T-FILM-SPOKEN-WORD-CAPTION",
+  "film": "CaffoClaw sizzle reel",
+  "how": "new card from our film",
+  "watch": "https://www.youtube.com/watch?v=kytfI1yn4P0&t=34s",
+  "pitch": "Words of a spoken line slam in as the voice says them; the second line comes in larger and in gold.",
+  "files": [
+   "sizzle-reel/spoken-word-caption/clip-033.7-035.9s.mp4",
+   "sizzle-reel/spoken-word-caption/frame-034.0s.jpg",
+   "sizzle-reel/spoken-word-caption/frame-034.3s.jpg",
+   "sizzle-reel/spoken-word-caption/frame-035.2s.jpg"
+  ]
+ },
+ {
+  "technique": "Still wall",
+  "atlas_card": "T-FILM-STILL-WALL-BACKDROP",
+  "film": "CaffoClaw sizzle reel",
+  "how": "new card from our film",
+  "watch": "https://www.youtube.com/watch?v=kytfI1yn4P0&t=42s",
+  "pitch": "A dark wall of thumbnails sits behind the words: two depths in the Live section, a flipping mosaic on the end card.",
+  "files": [
+   "sizzle-reel/still-wall-backdrop/clip-042.3-044s.mp4",
+   "sizzle-reel/still-wall-backdrop/clip-052-053.5s.mp4",
+   "sizzle-reel/still-wall-backdrop/frame-043.0s.jpg",
+   "sizzle-reel/still-wall-backdrop/frame-048.0s.jpg",
+   "sizzle-reel/still-wall-backdrop/frame-052.5s.jpg",
+   "sizzle-reel/still-wall-backdrop/frame-056.0s.jpg"
+  ]
+ },
+ {
+  "technique": "Impact stack",
+  "atlas_card": "T-FILM-IMPACT-STACK",
+  "film": "CaffoClaw sizzle reel",
+  "how": "new card from our film",
+  "watch": "https://www.youtube.com/watch?v=kytfI1yn4P0&t=42s",
+  "pitch": "On a hit the picture flashes and its colour fringes widen for a tenth of a second; big hits add a camera lunge.",
+  "files": [
+   "sizzle-reel/impacstack/clip-042.1-042.9s.mp4",
+   "sizzle-reel/impacstack/frame-042.23s.jpg",
+   "sizzle-reel/impacstack/frame-042.26s.jpg",
+   "sizzle-reel/impacstack/frame-042.35s.jpg",
+   "sizzle-reel/impacstack/clip-021.9-022.5s.mp4",
+   "sizzle-reel/impacstack/frame-022.02s.jpg",
+   "sizzle-reel/impacstack/frame-022.08s.jpg",
+   "sizzle-reel/impacstack/frame-022.3s.jpg"
+  ]
+ },
+ {
+  "technique": "Last-pass grade",
+  "atlas_card": "T-FILM-LAST-PASS-GRADE",
+  "film": "CaffoClaw sizzle reel",
+  "how": "new card from our film",
+  "watch": "https://www.youtube.com/watch?v=kytfI1yn4P0&t=28s",
+  "pitch": "One final shader tints shadows cool and highlights warm, curves the frame slightly and splits colour toward the edges.",
+  "files": [
+   "sizzle-reel/laspass-grade/clip-027.6-028.6s.mp4",
+   "sizzle-reel/laspass-grade/frame-028.05s.jpg",
+   "sizzle-reel/laspass-grade/frame-028.3s.jpg"
+  ]
+ },
+ {
+  "technique": "Letterbox bars",
+  "atlas_card": "T-FILM-LETTERBOX-BARS",
+  "film": "CaffoClaw sizzle reel",
+  "how": "new card from our film",
+  "watch": "https://www.youtube.com/watch?v=kytfI1yn4P0&t=5s",
+  "pitch": "One letterbox value blacks out 5.25 percent of the frame at top and bottom; sections set it or ease it in and out.",
+  "files": [
+   "sizzle-reel/letterbox-bars/clip-005.2-006.5s.mp4",
+   "sizzle-reel/letterbox-bars/clip-052-053.3s.mp4",
+   "sizzle-reel/letterbox-bars/frame-005.3s.jpg",
+   "sizzle-reel/letterbox-bars/frame-005.95s.jpg",
+   "sizzle-reel/letterbox-bars/frame-052.0s.jpg",
+   "sizzle-reel/letterbox-bars/frame-053.3s.jpg"
+  ]
+ },
+ {
+  "technique": "Corner HUD",
+  "atlas_card": "T-FILM-SITE-CHROME-HUD",
+  "film": "CaffoClaw sizzle reel",
+  "how": "new card from our film",
+  "watch": "https://www.youtube.com/watch?v=kytfI1yn4P0&t=11s",
+  "pitch": "Corner text, a section label and a progress or time readout stay on top of every shot, framing the whole film.",
+  "files": [
+   "sizzle-reel/site-chrome-hud/clip-011.5-014s.mp4",
+   "sizzle-reel/site-chrome-hud/frame-012.4s.jpg",
+   "sizzle-reel/site-chrome-hud/frame-020.0s.jpg",
+   "sizzle-reel/site-chrome-hud/frame-047.5s.jpg",
+   "sizzle-reel/site-chrome-hud/clip-022.6-024.6s.mp4",
+   "sizzle-reel/site-chrome-hud/frame-018.5s.jpg",
+   "sizzle-reel/site-chrome-hud/frame-022.7s.jpg",
+   "sizzle-reel/site-chrome-hud/frame-024.1s.jpg"
+  ]
+ },
+ {
+  "technique": "Baseline rise",
+  "atlas_card": "T-FILM-MASKED-BASELINE-RISE",
+  "film": "CaffoClaw sizzle reel",
+  "how": "new card from our film",
+  "watch": "https://eatlalascakes.com/#trailer",
+  "pitch": "Letters slide up one by one from behind an invisible edge under the baseline, so a line grows out of its own ground.",
+  "files": [
+   "sizzle-reel/masked-baseline-rise/clip-024-025.6s.mp4",
+   "sizzle-reel/masked-baseline-rise/frame-024.07s.jpg",
+   "sizzle-reel/masked-baseline-rise/frame-024.13s.jpg",
+   "sizzle-reel/masked-baseline-rise/frame-025.13s.jpg",
+   "sizzle-reel/masked-baseline-rise/clip-007.5-008.7s.mp4",
+   "sizzle-reel/masked-baseline-rise/frame-007.77s.jpg",
+   "sizzle-reel/masked-baseline-rise/frame-007.9s.jpg",
+   "sizzle-reel/masked-baseline-rise/frame-008.1s.jpg"
+  ]
+ },
+ {
+  "technique": "Track-in",
+  "atlas_card": "T-FILM-WORDMARK-TRACK-IN",
+  "film": "CaffoClaw sizzle reel",
+  "how": "new card from our film",
+  "watch": "https://caffoclaw.com/",
+  "pitch": "A name starts as a faint clump at the middle of the word and its letters spread out to their places as they brighten.",
+  "files": [
+   "sizzle-reel/wordmark-track-in/clip-009.8-011.1s.mp4",
+   "sizzle-reel/wordmark-track-in/frame-010.0s.jpg",
+   "sizzle-reel/wordmark-track-in/frame-010.2s.jpg",
+   "sizzle-reel/wordmark-track-in/frame-010.6s.jpg",
+   "sizzle-reel/wordmark-track-in/clip-003.7-005.4s.mp4",
+   "sizzle-reel/wordmark-track-in/frame-003.9s.jpg",
+   "sizzle-reel/wordmark-track-in/frame-004.1s.jpg",
+   "sizzle-reel/wordmark-track-in/frame-004.5s.jpg"
+  ]
+ },
+ {
+  "technique": "Charge to white",
+  "atlas_card": "T-FILM-PUSH-SHAKE-WHITE-EXIT",
+  "film": "Bakery site trailer",
+  "how": "new card from our film",
+  "watch": "https://eatlalascakes.com/#trailer",
+  "pitch": "A scene creeps in and trembles harder and harder, whitens in its last tenth, and the next one begins on a hard cut.",
+  "files": [
+   "bakery-trailer/push-shake-white-exit/clip-036.6-038.1s.mp4",
+   "bakery-trailer/push-shake-white-exit/frame-036.9s.jpg",
+   "bakery-trailer/push-shake-white-exit/frame-037.7s.jpg",
+   "bakery-trailer/push-shake-white-exit/frame-037.93s.jpg",
+   "bakery-trailer/push-shake-white-exit/frame-037.97s.jpg"
+  ]
+ },
+ {
+  "technique": "Hex mosaic wipe",
+  "atlas_card": "T-FILM-HEX-MOSAIC-WIPE",
+  "film": "CaffoClaw sizzle reel",
+  "how": "new card from our film",
+  "watch": "https://www.youtube.com/watch?v=kytfI1yn4P0&t=41s",
+  "pitch": "Hexagon cells open in a wave across the frame, each a little out of order, each rim glowing gold as it opens.",
+  "files": [
+   "sizzle-reel/hex-mosaic-wipe/clip-041-043s.mp4",
+   "sizzle-reel/hex-mosaic-wipe/frame-041.75s.jpg",
+   "sizzle-reel/hex-mosaic-wipe/frame-041.9s.jpg"
+  ]
+ },
+ {
+  "technique": "Slice slide",
+  "atlas_card": "T-FILM-SLICE-SLIDE",
+  "film": "CaffoClaw sizzle reel",
+  "how": "new card from our film",
+  "watch": "https://www.youtube.com/watch?v=kytfI1yn4P0&t=15s",
+  "pitch": "The old picture splits into nine bands that slide out left and right in turn, each a little late, revealing the new one.",
+  "files": [
+   "sizzle-reel/slice-slide/clip-015.2-017s.mp4",
+   "sizzle-reel/slice-slide/frame-015.97s.jpg",
+   "sizzle-reel/slice-slide/frame-016.1s.jpg"
+  ]
+ },
+ {
+  "technique": "Blinds flip",
+  "atlas_card": "T-FILM-BLINDS-FLIP",
+  "film": "CaffoClaw sizzle reel",
+  "how": "new card from our film",
+  "watch": "https://www.youtube.com/watch?v=kytfI1yn4P0&t=20s",
+  "pitch": "Fourteen vertical strips turn over left to right like blinds, darkening as they turn, to show the next shot.",
+  "files": [
+   "sizzle-reel/blinds-flip/clip-020-021.8s.mp4",
+   "sizzle-reel/blinds-flip/frame-020.77s.jpg",
+   "sizzle-reel/blinds-flip/frame-020.83s.jpg"
+  ]
+ },
+ {
+  "technique": "Diamond window",
+  "atlas_card": "T-FILM-DIAMOND-WINDOW",
+  "film": "CaffoClaw sizzle reel",
+  "how": "new card from our film",
+  "watch": "https://www.youtube.com/watch?v=kytfI1yn4P0&t=25s",
+  "pitch": "A diamond, the brand's shape, opens from the centre with a gold glow on its edge and shows the next shot inside.",
+  "files": [
+   "sizzle-reel/diamond-window/clip-024.8-026.6s.mp4",
+   "sizzle-reel/diamond-window/frame-025.52s.jpg",
+   "sizzle-reel/diamond-window/frame-025.65s.jpg"
+  ]
+ },
+ {
+  "technique": "Whip push",
+  "atlas_card": "T-FILM-WHIP-PUSH",
+  "film": "CaffoClaw sizzle reel",
+  "how": "new card from our film",
+  "watch": "https://www.youtube.com/watch?v=kytfI1yn4P0&t=30s",
+  "pitch": "Old and new pictures slide across together with a smoothstep, heavily motion blurred, so the new shot arrives moving.",
+  "files": [
+   "sizzle-reel/whip-push/clip-029.7-031.3s.mp4",
+   "sizzle-reel/whip-push/frame-030.42s.jpg",
+   "sizzle-reel/whip-push/frame-030.48s.jpg"
+  ]
+ },
+ {
+  "technique": "Zoom-through",
+  "atlas_card": "T-FILM-ZOOM-THROUGH",
+  "film": "CaffoClaw sizzle reel",
+  "how": "new card from our film",
+  "watch": "https://www.youtube.com/watch?v=kytfI1yn4P0&t=36s",
+  "pitch": "The old picture is magnified with a radial blur while the new one grows from small in the centre; they cross halfway.",
+  "files": [
+   "sizzle-reel/zoom-through/clip-035.3-037s.mp4",
+   "sizzle-reel/zoom-through/frame-036.13s.jpg",
+   "sizzle-reel/zoom-through/frame-036.2s.jpg"
+  ]
+ },
+ {
+  "technique": "Card fan",
+  "atlas_card": "T-CAROUSEL-CARD-FAN",
+  "film": "CaffoClaw sizzle reel",
+  "how": "our example, primary, on an existing card",
+  "watch": "https://www.youtube.com/watch?v=kytfI1yn4P0",
+  "pitch": "A hand of cards fans across the frame; the picked card lifts out of the fan and grows.",
+  "files": [
+   "sizzle-reel/carousel-card-fan/clip-023.6-025.4s.mp4",
+   "sizzle-reel/carousel-card-fan/frame-023.8s.jpg",
+   "sizzle-reel/carousel-card-fan/frame-024.2s.jpg",
+   "sizzle-reel/carousel-card-fan/frame-024.6s.jpg",
+   "sizzle-reel/carousel-card-fan/frame-025.2s.jpg"
+  ]
+ },
+ {
+  "technique": "Drum carousel",
+  "atlas_card": "T-CAROUSEL-DRUM",
+  "film": "CaffoClaw sizzle reel",
+  "how": "our example, primary, on an existing card",
+  "watch": "https://www.youtube.com/watch?v=kytfI1yn4P0",
+  "pitch": "Cards stand around a drum seen from outside; the backs of the far cards show through the gaps.",
+  "files": [
+   "sizzle-reel/carousel-drum/clip-049.5-051.5s.mp4",
+   "sizzle-reel/carousel-drum/frame-049.9s.jpg",
+   "sizzle-reel/carousel-drum/frame-050.2s.jpg",
+   "sizzle-reel/carousel-drum/frame-050.6s.jpg",
+   "sizzle-reel/carousel-drum/frame-051.0s.jpg"
+  ]
+ },
+ {
+  "technique": "Arch carousel",
+  "atlas_card": "T-CAROUSEL-ARCH",
+  "film": "Bakery site trailer",
+  "how": "our example, supporting, on an existing card",
+  "watch": "https://eatlalascakes.com/#trailer",
+  "pitch": "Cards ride a large circle and tilt with the curve; the one at the top stands upright and larger.",
+  "files": [
+   "bakery-trailer/carousel-arch/clip-044-047s.mp4",
+   "bakery-trailer/carousel-arch/frame-044.1s.jpg",
+   "bakery-trailer/carousel-arch/frame-044.4s.jpg",
+   "bakery-trailer/carousel-arch/frame-045.6s.jpg",
+   "bakery-trailer/carousel-arch/frame-046.5s.jpg"
+  ]
+ },
+ {
+  "technique": "Every format, one timeline",
+  "atlas_card": "M04",
+  "film": "CaffoClaw site trailer",
+  "how": "our example, supporting, on an existing card",
+  "watch": "https://caffoclaw.com/",
+  "pitch": "Lay scenes out with layout(w, h), render 9:16, 1:1 and 16:9 from one timeline, and reframe type and UI per format.",
+  "files": [
+   "site-trailer/m04/clip-027.4-027.9s.mp4",
+   "site-trailer/m04/frame-027.62s.jpg",
+   "site-trailer/m04/frame-027.66s.jpg",
+   "site-trailer/m04/frame-027.69s.jpg"
+  ]
+ },
+ {
+  "technique": "Springs and beat grid",
+  "atlas_card": "M05",
+  "film": "CaffoClaw site trailer",
+  "how": "our example, primary, on an existing card",
+  "watch": "https://caffoclaw.com/",
+  "pitch": "Swap easing curves for closed-form springs, one per target change; put states on beats, big moments on downbeats.",
+  "files": [
+   "site-trailer/m05/clip-000-006s.mp4",
+   "site-trailer/m05/clip-005.8-008.3s.mp4",
+   "site-trailer/m05/frame-000.5s.jpg",
+   "site-trailer/m05/frame-003.5s.jpg",
+   "site-trailer/m05/frame-006.4s.jpg",
+   "site-trailer/m05/frame-007.1s.jpg",
+   "site-trailer/m05/frame-007.4s.jpg",
+   "site-trailer/m05/frame-007.75s.jpg"
+  ]
+ },
+ {
+  "technique": "Springs and beat grid",
+  "atlas_card": "M05",
+  "film": "Plein Air",
+  "how": "our example, supporting, on an existing card",
+  "watch": "https://www.youtube.com/watch?v=24DY0Gz3CDU",
+  "pitch": "Swap easing curves for closed-form springs, one per target change; put states on beats, big moments on downbeats.",
+  "files": [
+   "plein-air/m05/clip-038-041s.mp4",
+   "plein-air/m05/frame-038.1s.jpg",
+   "plein-air/m05/frame-038.35s.jpg",
+   "plein-air/m05/frame-038.6s.jpg",
+   "plein-air/m05/frame-038.85s.jpg",
+   "plein-air/m05/clip-126.5-130.5s.mp4",
+   "plein-air/m05/frame-128.0s.jpg",
+   "plein-air/m05/frame-128.9s.jpg"
+  ]
+ },
+ {
+  "technique": "Spotlight thunk",
+  "atlas_card": "T-PDOOM-SPOTLIGHT-THUNK",
+  "film": "CaffoClaw sizzle reel",
+  "how": "our example, supporting, on an existing card",
+  "watch": "https://www.youtube.com/watch?v=kytfI1yn4P0",
+  "pitch": "The source keys one light through an overshoot flicker; ours strikes a projector lamp in stutters, then flickers.",
+  "files": [
+   "sizzle-reel/pdoom-spotlighthunk/clip-000-000.9s.mp4",
+   "sizzle-reel/pdoom-spotlighthunk/frame-000.1s.jpg",
+   "sizzle-reel/pdoom-spotlighthunk/frame-000.15s.jpg",
+   "sizzle-reel/pdoom-spotlighthunk/frame-000.25s.jpg"
+  ]
+ },
+ {
+  "technique": "Typewriter strikes",
+  "atlas_card": "T-PDOOM-TYPEWRITER-STRIKES-SYNC",
+  "film": "CaffoClaw sizzle reel",
+  "how": "our example, supporting, on an existing card",
+  "watch": "https://www.youtube.com/watch?v=kytfI1yn4P0",
+  "pitch": "The source types with imperfect strikes and a camera on the carriage; ours turns each glyph hard on at a fixed rate.",
+  "files": [
+   "sizzle-reel/pdoom-typewriter-strikes-sync/clip-004.2-005.3s.mp4",
+   "sizzle-reel/pdoom-typewriter-strikes-sync/frame-004.5s.jpg",
+   "sizzle-reel/pdoom-typewriter-strikes-sync/frame-004.62s.jpg",
+   "sizzle-reel/pdoom-typewriter-strikes-sync/frame-004.9s.jpg"
+  ]
+ },
+ {
+  "technique": "Grid through a lens",
+  "atlas_card": "T-PDOOM-ANTIALIASED-GRID-THROUGH-LENS",
+  "film": "CaffoClaw sizzle reel",
+  "how": "our example, supporting, on an existing card",
+  "watch": "https://www.youtube.com/watch?v=kytfI1yn4P0",
+  "pitch": "The source draws an alias-free grid in a shader; ours tilts a canvas-drawn grid texture into a glowing floor.",
+  "files": [
+   "sizzle-reel/pdoom-antialiased-grid-through-lens/clip-026-027.4s.mp4",
+   "sizzle-reel/pdoom-antialiased-grid-through-lens/frame-026.45s.jpg",
+   "sizzle-reel/pdoom-antialiased-grid-through-lens/frame-027.05s.jpg"
+  ]
+ },
+ {
+  "technique": "Thrown from a slot",
+  "atlas_card": "T-PDOOM-FLAT-CARDS-THROWN-FROM-A-SLOT-ON-KICKS",
+  "film": "CaffoClaw sizzle reel",
+  "how": "our example, supporting, on an existing card",
+  "watch": "https://www.youtube.com/watch?v=kytfI1yn4P0",
+  "pitch": "The source throws flat cards from a slot with snapped spin; ours throws eight 3D drinking vessels on parabolas.",
+  "files": [
+   "sizzle-reel/pdoom-flacards-thrown-from-a-sloon-kicks/clip-030.9-032.9s.mp4",
+   "sizzle-reel/pdoom-flacards-thrown-from-a-sloon-kicks/frame-031.55s.jpg",
+   "sizzle-reel/pdoom-flacards-thrown-from-a-sloon-kicks/frame-031.85s.jpg",
+   "sizzle-reel/pdoom-flacards-thrown-from-a-sloon-kicks/frame-032.6s.jpg"
+  ]
+ },
+ {
+  "technique": "Beat-cut camera",
+  "atlas_card": "T-PDOOM-BEAT-CUT-CAMERA-SNAP-REFRAMES",
+  "film": "CaffoClaw sizzle reel",
+  "how": "our example, supporting, on an existing card",
+  "watch": "https://www.youtube.com/watch?v=kytfI1yn4P0",
+  "pitch": "The source snap-reframes a handheld camera each beat; ours adds slow noise drift to a camera that otherwise holds.",
+  "files": [
+   "sizzle-reel/pdoom-beacucamera-snap-reframes/clip-044-046.5s.mp4",
+   "sizzle-reel/pdoom-beacucamera-snap-reframes/frame-044.5s.jpg",
+   "sizzle-reel/pdoom-beacucamera-snap-reframes/frame-045.5s.jpg"
+  ]
+ },
+ {
+  "technique": "Stateless hash particles",
+  "atlas_card": "T-PDOOM-STATELESS-HASH-PARTICLES",
+  "film": "Bakery site trailer",
+  "how": "our example, supporting, on an existing card",
+  "watch": "https://eatlalascakes.com/#trailer",
+  "pitch": "Each particle is recomputed every frame from its index, so any frame renders alone; ours: sprinkle burst, falling dots.",
+  "files": [
+   "bakery-trailer/pdoom-stateless-hash-particles/clip-001.5-003.5s.mp4",
+   "bakery-trailer/pdoom-stateless-hash-particles/clip-044-045.6s.mp4",
+   "bakery-trailer/pdoom-stateless-hash-particles/frame-001.73s.jpg",
+   "bakery-trailer/pdoom-stateless-hash-particles/frame-002.13s.jpg",
+   "bakery-trailer/pdoom-stateless-hash-particles/frame-002.6s.jpg",
+   "bakery-trailer/pdoom-stateless-hash-particles/frame-044.3s.jpg",
+   "bakery-trailer/pdoom-stateless-hash-particles/frame-044.9s.jpg"
+  ]
+ },
+ {
+  "technique": "Logo draws itself",
+  "atlas_card": "T-FILM-LOGO-SELF-DRAW",
+  "film": "CaffoClaw sizzle reel",
+  "how": "our example, supporting, on an existing card",
+  "watch": "https://www.youtube.com/watch?v=kytfI1yn4P0",
+  "pitch": "Each stroke of the mark is drawn on by its own progress value, in order, and the final dot pops in on a spring.",
+  "files": [
+   "sizzle-reel/logo-self-draw/clip-002-004.6s.mp4",
+   "sizzle-reel/logo-self-draw/frame-002.5s.jpg",
+   "sizzle-reel/logo-self-draw/frame-003.0s.jpg",
+   "sizzle-reel/logo-self-draw/frame-003.5s.jpg",
+   "sizzle-reel/logo-self-draw/frame-004.0s.jpg"
+  ]
+ },
+ {
+  "technique": "Accelerating ending",
+  "atlas_card": "T-PDOOM-ACCELERATING-SEQUENCE-ENDING",
+  "film": "CaffoClaw site trailer",
+  "how": "our example, primary, on an existing card",
+  "watch": "https://caffoclaw.com/",
+  "pitch": "Event gaps shrink on a beat grid and the run ends on a beat; ours does it with shot cuts, then wall tiles.",
+  "files": [
+   "site-trailer/pdoom-accelerating-sequence-ending/clip-026.9-029.6s.mp4",
+   "site-trailer/pdoom-accelerating-sequence-ending/frame-027.3s.jpg",
+   "site-trailer/pdoom-accelerating-sequence-ending/frame-027.8s.jpg",
+   "site-trailer/pdoom-accelerating-sequence-ending/frame-028.8s.jpg",
+   "site-trailer/pdoom-accelerating-sequence-ending/frame-029.6s.jpg"
+  ]
+ },
+ {
+  "technique": "Pen reveal, by point list",
+  "atlas_card": "T-PDOOM-ARC-LENGTH-PEN-REVEAL",
+  "film": "Bakery site trailer",
+  "how": "our example, supporting, on an existing card",
+  "watch": "https://eatlalascakes.com/#trailer",
+  "pitch": "A line draws itself along a path; the source cuts a distance field by arc length, ours strokes a growing point prefix.",
+  "files": [
+   "bakery-trailer/pdoom-arc-length-pen-reveal/clip-000-002s.mp4",
+   "bakery-trailer/pdoom-arc-length-pen-reveal/frame-000.8s.jpg",
+   "bakery-trailer/pdoom-arc-length-pen-reveal/frame-001.1s.jpg",
+   "bakery-trailer/pdoom-arc-length-pen-reveal/frame-001.4s.jpg"
+  ]
+ },
+ {
+  "technique": "Dust motes",
+  "atlas_card": "T-PDOOM-DETERMINISTIC-DUST-MOTES",
+  "film": "CaffoClaw sizzle reel",
+  "how": "our example, supporting, on an existing card",
+  "watch": "https://www.youtube.com/watch?v=kytfI1yn4P0",
+  "pitch": "Hashed motes drift as a pure function of time and draw additively; the source lights them, ours twinkles them.",
+  "files": [
+   "sizzle-reel/pdoom-deterministic-dusmotes/clip-002-004s.mp4",
+   "sizzle-reel/pdoom-deterministic-dusmotes/frame-002.5s.jpg",
+   "sizzle-reel/pdoom-deterministic-dusmotes/frame-004.5s.jpg"
+  ]
+ },
+ {
+  "technique": "Bloom and halation",
+  "atlas_card": "T-PDOOM-HDR-BLOOM-HALATION-PYRAMID",
+  "film": "CaffoClaw sizzle reel",
+  "how": "our example, primary, on an existing card",
+  "watch": "https://www.youtube.com/watch?v=kytfI1yn4P0",
+  "pitch": "A soft-knee bright pass feeds a blurred mip pyramid added back, plus a warm halation; ours has four levels.",
+  "files": [
+   "sizzle-reel/pdoom-hdr-bloom-halation-pyramid/clip-052-054.5s.mp4",
+   "sizzle-reel/pdoom-hdr-bloom-halation-pyramid/frame-053.0s.jpg",
+   "sizzle-reel/pdoom-hdr-bloom-halation-pyramid/frame-054.0s.jpg"
+  ]
+ },
+ {
+  "technique": "One system, many looks",
+  "atlas_card": "T-PDOOM-STYLE-BIBLE-MANY-LOOKS-ONE-SYSTEM",
+  "film": "Bakery site trailer",
+  "how": "our example, primary, on an existing card",
+  "watch": "https://eatlalascakes.com/#trailer",
+  "pitch": "One palette, a few type voices and one finish are fixed first, so scenes look different and still read as one film.",
+  "files": [
+   "bakery-trailer/pdoom-style-bible-many-looks-one-system/clip-024-031s.mp4",
+   "bakery-trailer/pdoom-style-bible-many-looks-one-system/frame-024.5s.jpg",
+   "bakery-trailer/pdoom-style-bible-many-looks-one-system/frame-026.5s.jpg",
+   "bakery-trailer/pdoom-style-bible-many-looks-one-system/frame-028.5s.jpg",
+   "bakery-trailer/pdoom-style-bible-many-looks-one-system/frame-030.5s.jpg"
+  ]
+ },
+ {
+  "technique": "Sub-frame motion blur",
+  "atlas_card": "T-PDOOM-SUBFRAME-ACCUMULATION-MOTION-BLUR",
+  "film": "CaffoClaw sizzle reel",
+  "how": "our example, primary, on an existing card",
+  "watch": "https://www.youtube.com/watch?v=kytfI1yn4P0",
+  "pitch": "Each frame averages several moments inside a shutter; ours uses 12 samples at a wide shutter during a camera travel.",
+  "files": [
+   "sizzle-reel/pdoom-subframe-accumulation-motion-blur/clip-023-024.2s.mp4",
+   "sizzle-reel/pdoom-subframe-accumulation-motion-blur/frame-023.3s.jpg",
+   "sizzle-reel/pdoom-subframe-accumulation-motion-blur/frame-023.5s.jpg",
+   "sizzle-reel/pdoom-subframe-accumulation-motion-blur/frame-023.7s.jpg",
+   "sizzle-reel/pdoom-subframe-accumulation-motion-blur/frame-025.2s.jpg"
+  ]
+ },
+ {
+  "technique": "Clip wipe on text",
+  "atlas_card": "T-PDOOM-SYLLABLE-ACCURATE-CLIP-WIPE",
+  "film": "Bakery site trailer",
+  "how": "our example, supporting, on an existing card",
+  "watch": "https://eatlalascakes.com/#trailer",
+  "pitch": "A clip rectangle uncovers text left to right; the source follows sung syllables, ours one eased sweep per line.",
+  "files": [
+   "bakery-trailer/pdoom-syllable-accurate-clip-wipe/clip-044.9-046s.mp4",
+   "bakery-trailer/pdoom-syllable-accurate-clip-wipe/frame-045.1s.jpg",
+   "bakery-trailer/pdoom-syllable-accurate-clip-wipe/frame-045.2s.jpg",
+   "bakery-trailer/pdoom-syllable-accurate-clip-wipe/frame-045.3s.jpg"
+  ]
+ },
+ {
+  "technique": "Mid-tone grain",
+  "atlas_card": "T-PDOOM-TWO-SCALE-MIDTONE-GRAIN",
+  "film": "CaffoClaw sizzle reel",
+  "how": "our example, supporting, on an existing card",
+  "watch": "https://www.youtube.com/watch?v=kytfI1yn4P0",
+  "pitch": "Grain weighted toward the mid-tones with a final dither; ours sums two per-pixel hashes and has no coarser layer.",
+  "files": [
+   "sizzle-reel/pdoom-two-scale-midtone-grain/frame-002.5s.jpg",
+   "sizzle-reel/pdoom-two-scale-midtone-grain/crop-004.5s-x3.jpg",
+   "sizzle-reel/pdoom-two-scale-midtone-grain/pair-002.5s-gain9.jpg"
+  ]
+ },
+ {
+  "technique": "Shader background",
+  "atlas_card": "P-SHADER-01",
+  "film": "CaffoClaw site trailer",
+  "how": "our example, primary, on an existing card",
+  "watch": "https://caffoclaw.com/",
+  "pitch": "Render a silent abstract background as frames or MP4, with motion and loop checks tested on software rendering.",
+  "files": [
+   "site-trailer/p-shader-01/clip-008-011s.mp4",
+   "site-trailer/p-shader-01/frame-008.6s.jpg",
+   "site-trailer/p-shader-01/frame-009.5s.jpg",
+   "site-trailer/p-shader-01/frame-010.4s.jpg"
   ]
  }
 ]
