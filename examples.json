@@ -22,12 +22,12 @@
   "watch": "https://eatlalascakes.com/#trailer",
   "pitch": "Letters sit on a slowly turning circle; a dashed ring turns the opposite way; a small star can ride the ring.",
   "files": [
-   "bakery-trailer/ring-texorbit/clip-006-008s.mp4",
-   "bakery-trailer/ring-texorbit/clip-035.1-037s.mp4",
-   "bakery-trailer/ring-texorbit/frame-006.4s.jpg",
-   "bakery-trailer/ring-texorbit/frame-007.4s.jpg",
-   "bakery-trailer/ring-texorbit/frame-035.5s.jpg",
-   "bakery-trailer/ring-texorbit/frame-036.5s.jpg"
+   "bakery-trailer/ring-text-orbit/clip-006-008s.mp4",
+   "bakery-trailer/ring-text-orbit/clip-035.1-037s.mp4",
+   "bakery-trailer/ring-text-orbit/frame-006.4s.jpg",
+   "bakery-trailer/ring-text-orbit/frame-007.4s.jpg",
+   "bakery-trailer/ring-text-orbit/frame-035.5s.jpg",
+   "bakery-trailer/ring-text-orbit/frame-036.5s.jpg"
   ]
  },
  {
@@ -86,12 +86,12 @@
   "watch": "https://eatlalascakes.com/#trailer",
   "pitch": "An arch-topped frame rises into place, tilts 2 degrees, zooms 6 percent a second, and swaps photos in a growing circle.",
   "files": [
-   "bakery-trailer/arch-portrairise/clip-010-014.4s.mp4",
-   "bakery-trailer/arch-portrairise/frame-010.1s.jpg",
-   "bakery-trailer/arch-portrairise/frame-010.45s.jpg",
-   "bakery-trailer/arch-portrairise/frame-011.5s.jpg",
-   "bakery-trailer/arch-portrairise/frame-012.1s.jpg",
-   "bakery-trailer/arch-portrairise/frame-014.15s.jpg"
+   "bakery-trailer/arch-portrait-rise/clip-010-014.4s.mp4",
+   "bakery-trailer/arch-portrait-rise/frame-010.1s.jpg",
+   "bakery-trailer/arch-portrait-rise/frame-010.45s.jpg",
+   "bakery-trailer/arch-portrait-rise/frame-011.5s.jpg",
+   "bakery-trailer/arch-portrait-rise/frame-012.1s.jpg",
+   "bakery-trailer/arch-portrait-rise/frame-014.15s.jpg"
   ]
  },
  {
@@ -102,11 +102,11 @@
   "watch": "https://eatlalascakes.com/#trailer",
   "pitch": "A radial dim comes up, a numeral counts to 58 and slows into it, then squashes to a line and opens as 7, with its label.",
   "files": [
-   "bakery-trailer/counup-flip/clip-019.2-021.9s.mp4",
-   "bakery-trailer/counup-flip/frame-019.6s.jpg",
-   "bakery-trailer/counup-flip/frame-020.4s.jpg",
-   "bakery-trailer/counup-flip/frame-021.5s.jpg",
-   "bakery-trailer/counup-flip/frame-021.77s.jpg"
+   "bakery-trailer/count-up-flip/clip-019.2-021.9s.mp4",
+   "bakery-trailer/count-up-flip/frame-019.6s.jpg",
+   "bakery-trailer/count-up-flip/frame-020.4s.jpg",
+   "bakery-trailer/count-up-flip/frame-021.5s.jpg",
+   "bakery-trailer/count-up-flip/frame-021.77s.jpg"
   ]
  },
  {
@@ -194,10 +194,10 @@
   "watch": "https://eatlalascakes.com/#trailer",
   "pitch": "Each new full-screen panel sweeps in from the right behind a leaning edge with a thick white line, in 0.36 s.",
   "files": [
-   "bakery-trailer/slanpanel-wipe/clip-024.8-027.3s.mp4",
-   "bakery-trailer/slanpanel-wipe/frame-025.03s.jpg",
-   "bakery-trailer/slanpanel-wipe/frame-025.1s.jpg",
-   "bakery-trailer/slanpanel-wipe/frame-026.07s.jpg"
+   "bakery-trailer/slant-panel-wipe/clip-024.8-027.3s.mp4",
+   "bakery-trailer/slant-panel-wipe/frame-025.03s.jpg",
+   "bakery-trailer/slant-panel-wipe/frame-025.1s.jpg",
+   "bakery-trailer/slant-panel-wipe/frame-026.07s.jpg"
   ]
  },
  {
@@ -236,11 +236,11 @@
   "watch": "https://eatlalascakes.com/#trailer",
   "pitch": "A round cake pops in, slice lines appear, and its eight wedges fly outward spinning, and the logo card follows.",
   "files": [
-   "bakery-trailer/wedge-splireveal/clip-043.2-044.6s.mp4",
-   "bakery-trailer/wedge-splireveal/frame-043.6s.jpg",
-   "bakery-trailer/wedge-splireveal/frame-043.83s.jpg",
-   "bakery-trailer/wedge-splireveal/frame-043.9s.jpg",
-   "bakery-trailer/wedge-splireveal/frame-044.1s.jpg"
+   "bakery-trailer/wedge-split-reveal/clip-043.2-044.6s.mp4",
+   "bakery-trailer/wedge-split-reveal/frame-043.6s.jpg",
+   "bakery-trailer/wedge-split-reveal/frame-043.83s.jpg",
+   "bakery-trailer/wedge-split-reveal/frame-043.9s.jpg",
+   "bakery-trailer/wedge-split-reveal/frame-044.1s.jpg"
   ]
  },
  {
@@ -408,11 +408,11 @@
   "watch": "https://caffoclaw.com/",
   "pitch": "Four clips of different shapes fly in from four edges on beats and settle, with a small wobble, into one block.",
   "files": [
-   "site-trailer/mixed-aspeccluster/clip-016-019.2s.mp4",
-   "site-trailer/mixed-aspeccluster/frame-016.3s.jpg",
-   "site-trailer/mixed-aspeccluster/frame-016.7s.jpg",
-   "site-trailer/mixed-aspeccluster/frame-017.2s.jpg",
-   "site-trailer/mixed-aspeccluster/frame-018.45s.jpg"
+   "site-trailer/mixed-aspect-cluster/clip-016-019.2s.mp4",
+   "site-trailer/mixed-aspect-cluster/frame-016.3s.jpg",
+   "site-trailer/mixed-aspect-cluster/frame-016.7s.jpg",
+   "site-trailer/mixed-aspect-cluster/frame-017.2s.jpg",
+   "site-trailer/mixed-aspect-cluster/frame-018.45s.jpg"
   ]
  },
  {
@@ -653,13 +653,13 @@
   "watch": "https://www.youtube.com/watch?v=kytfI1yn4P0&t=14s",
   "pitch": "Numbers climb by eased digits while a bar or a ring fills to the same fraction, in staggered rows or one gauge.",
   "files": [
-   "sizzle-reel/counup-bars/clip-014.4-016s.mp4",
-   "sizzle-reel/counup-bars/clip-019.2-020.9s.mp4",
-   "sizzle-reel/counup-bars/frame-014.8s.jpg",
-   "sizzle-reel/counup-bars/frame-015.1s.jpg",
-   "sizzle-reel/counup-bars/frame-019.7s.jpg",
-   "sizzle-reel/counup-bars/frame-020.1s.jpg",
-   "sizzle-reel/counup-bars/frame-020.6s.jpg"
+   "sizzle-reel/count-up-bars/clip-014.4-016s.mp4",
+   "sizzle-reel/count-up-bars/clip-019.2-020.9s.mp4",
+   "sizzle-reel/count-up-bars/frame-014.8s.jpg",
+   "sizzle-reel/count-up-bars/frame-015.1s.jpg",
+   "sizzle-reel/count-up-bars/frame-019.7s.jpg",
+   "sizzle-reel/count-up-bars/frame-020.1s.jpg",
+   "sizzle-reel/count-up-bars/frame-020.6s.jpg"
   ]
  },
  {
@@ -754,14 +754,14 @@
   "watch": "https://www.youtube.com/watch?v=kytfI1yn4P0&t=42s",
   "pitch": "On a hit the picture flashes and its colour fringes widen for a tenth of a second; big hits add a camera lunge.",
   "files": [
-   "sizzle-reel/impacstack/clip-042.1-042.9s.mp4",
-   "sizzle-reel/impacstack/frame-042.23s.jpg",
-   "sizzle-reel/impacstack/frame-042.26s.jpg",
-   "sizzle-reel/impacstack/frame-042.35s.jpg",
-   "sizzle-reel/impacstack/clip-021.9-022.5s.mp4",
-   "sizzle-reel/impacstack/frame-022.02s.jpg",
-   "sizzle-reel/impacstack/frame-022.08s.jpg",
-   "sizzle-reel/impacstack/frame-022.3s.jpg"
+   "sizzle-reel/impact-stack/clip-042.1-042.9s.mp4",
+   "sizzle-reel/impact-stack/frame-042.23s.jpg",
+   "sizzle-reel/impact-stack/frame-042.26s.jpg",
+   "sizzle-reel/impact-stack/frame-042.35s.jpg",
+   "sizzle-reel/impact-stack/clip-021.9-022.5s.mp4",
+   "sizzle-reel/impact-stack/frame-022.02s.jpg",
+   "sizzle-reel/impact-stack/frame-022.08s.jpg",
+   "sizzle-reel/impact-stack/frame-022.3s.jpg"
   ]
  },
  {
@@ -772,9 +772,9 @@
   "watch": "https://www.youtube.com/watch?v=kytfI1yn4P0&t=28s",
   "pitch": "One final shader tints shadows cool and highlights warm, curves the frame slightly and splits colour toward the edges.",
   "files": [
-   "sizzle-reel/laspass-grade/clip-027.6-028.6s.mp4",
-   "sizzle-reel/laspass-grade/frame-028.05s.jpg",
-   "sizzle-reel/laspass-grade/frame-028.3s.jpg"
+   "sizzle-reel/last-pass-grade/clip-027.6-028.6s.mp4",
+   "sizzle-reel/last-pass-grade/frame-028.05s.jpg",
+   "sizzle-reel/last-pass-grade/frame-028.3s.jpg"
   ]
  },
  {
@@ -816,17 +816,17 @@
   "atlas_card": "T-FILM-MASKED-BASELINE-RISE",
   "film": "CaffoClaw sizzle reel",
   "how": "new card from our film",
-  "watch": "https://eatlalascakes.com/#trailer",
+  "watch": "https://www.youtube.com/watch?v=kytfI1yn4P0&t=7s",
   "pitch": "Letters slide up one by one from behind an invisible edge under the baseline, so a line grows out of its own ground.",
   "files": [
-   "sizzle-reel/masked-baseline-rise/clip-024-025.6s.mp4",
-   "sizzle-reel/masked-baseline-rise/frame-024.07s.jpg",
-   "sizzle-reel/masked-baseline-rise/frame-024.13s.jpg",
-   "sizzle-reel/masked-baseline-rise/frame-025.13s.jpg",
    "sizzle-reel/masked-baseline-rise/clip-007.5-008.7s.mp4",
    "sizzle-reel/masked-baseline-rise/frame-007.77s.jpg",
    "sizzle-reel/masked-baseline-rise/frame-007.9s.jpg",
-   "sizzle-reel/masked-baseline-rise/frame-008.1s.jpg"
+   "sizzle-reel/masked-baseline-rise/frame-008.1s.jpg",
+   "sizzle-reel/masked-baseline-rise/clip-024-025.6s.mp4",
+   "sizzle-reel/masked-baseline-rise/frame-024.07s.jpg",
+   "sizzle-reel/masked-baseline-rise/frame-024.13s.jpg",
+   "sizzle-reel/masked-baseline-rise/frame-025.13s.jpg"
   ]
  },
  {
@@ -834,17 +834,17 @@
   "atlas_card": "T-FILM-WORDMARK-TRACK-IN",
   "film": "CaffoClaw sizzle reel",
   "how": "new card from our film",
-  "watch": "https://caffoclaw.com/",
+  "watch": "https://www.youtube.com/watch?v=kytfI1yn4P0&t=3s",
   "pitch": "A name starts as a faint clump at the middle of the word and its letters spread out to their places as they brighten.",
   "files": [
-   "sizzle-reel/wordmark-track-in/clip-009.8-011.1s.mp4",
-   "sizzle-reel/wordmark-track-in/frame-010.0s.jpg",
-   "sizzle-reel/wordmark-track-in/frame-010.2s.jpg",
-   "sizzle-reel/wordmark-track-in/frame-010.6s.jpg",
    "sizzle-reel/wordmark-track-in/clip-003.7-005.4s.mp4",
    "sizzle-reel/wordmark-track-in/frame-003.9s.jpg",
    "sizzle-reel/wordmark-track-in/frame-004.1s.jpg",
-   "sizzle-reel/wordmark-track-in/frame-004.5s.jpg"
+   "sizzle-reel/wordmark-track-in/frame-004.5s.jpg",
+   "sizzle-reel/wordmark-track-in/clip-009.8-011.1s.mp4",
+   "sizzle-reel/wordmark-track-in/frame-010.0s.jpg",
+   "sizzle-reel/wordmark-track-in/frame-010.2s.jpg",
+   "sizzle-reel/wordmark-track-in/frame-010.6s.jpg"
   ]
  },
  {
@@ -1043,10 +1043,10 @@
   "watch": "https://www.youtube.com/watch?v=kytfI1yn4P0",
   "pitch": "The source keys one light through an overshoot flicker; ours strikes a projector lamp in stutters, then flickers.",
   "files": [
-   "sizzle-reel/pdoom-spotlighthunk/clip-000-000.9s.mp4",
-   "sizzle-reel/pdoom-spotlighthunk/frame-000.1s.jpg",
-   "sizzle-reel/pdoom-spotlighthunk/frame-000.15s.jpg",
-   "sizzle-reel/pdoom-spotlighthunk/frame-000.25s.jpg"
+   "sizzle-reel/pdoom-spotlight-thunk/clip-000-000.9s.mp4",
+   "sizzle-reel/pdoom-spotlight-thunk/frame-000.1s.jpg",
+   "sizzle-reel/pdoom-spotlight-thunk/frame-000.15s.jpg",
+   "sizzle-reel/pdoom-spotlight-thunk/frame-000.25s.jpg"
   ]
  },
  {
@@ -1084,10 +1084,10 @@
   "watch": "https://www.youtube.com/watch?v=kytfI1yn4P0",
   "pitch": "The source throws flat cards from a slot with snapped spin; ours throws eight 3D drinking vessels on parabolas.",
   "files": [
-   "sizzle-reel/pdoom-flacards-thrown-from-a-sloon-kicks/clip-030.9-032.9s.mp4",
-   "sizzle-reel/pdoom-flacards-thrown-from-a-sloon-kicks/frame-031.55s.jpg",
-   "sizzle-reel/pdoom-flacards-thrown-from-a-sloon-kicks/frame-031.85s.jpg",
-   "sizzle-reel/pdoom-flacards-thrown-from-a-sloon-kicks/frame-032.6s.jpg"
+   "sizzle-reel/pdoom-flat-cards-thrown-from-a-slot-on-kicks/clip-030.9-032.9s.mp4",
+   "sizzle-reel/pdoom-flat-cards-thrown-from-a-slot-on-kicks/frame-031.55s.jpg",
+   "sizzle-reel/pdoom-flat-cards-thrown-from-a-slot-on-kicks/frame-031.85s.jpg",
+   "sizzle-reel/pdoom-flat-cards-thrown-from-a-slot-on-kicks/frame-032.6s.jpg"
   ]
  },
  {
@@ -1098,9 +1098,9 @@
   "watch": "https://www.youtube.com/watch?v=kytfI1yn4P0",
   "pitch": "The source snap-reframes a handheld camera each beat; ours adds slow noise drift to a camera that otherwise holds.",
   "files": [
-   "sizzle-reel/pdoom-beacucamera-snap-reframes/clip-044-046.5s.mp4",
-   "sizzle-reel/pdoom-beacucamera-snap-reframes/frame-044.5s.jpg",
-   "sizzle-reel/pdoom-beacucamera-snap-reframes/frame-045.5s.jpg"
+   "sizzle-reel/pdoom-beat-cut-camera-snap-reframes/clip-044-046.5s.mp4",
+   "sizzle-reel/pdoom-beat-cut-camera-snap-reframes/frame-044.5s.jpg",
+   "sizzle-reel/pdoom-beat-cut-camera-snap-reframes/frame-045.5s.jpg"
   ]
  },
  {
@@ -1172,9 +1172,9 @@
   "watch": "https://www.youtube.com/watch?v=kytfI1yn4P0",
   "pitch": "Hashed motes drift as a pure function of time and draw additively; the source lights them, ours twinkles them.",
   "files": [
-   "sizzle-reel/pdoom-deterministic-dusmotes/clip-002-004s.mp4",
-   "sizzle-reel/pdoom-deterministic-dusmotes/frame-002.5s.jpg",
-   "sizzle-reel/pdoom-deterministic-dusmotes/frame-004.5s.jpg"
+   "sizzle-reel/pdoom-deterministic-dust-motes/clip-002-004s.mp4",
+   "sizzle-reel/pdoom-deterministic-dust-motes/frame-002.5s.jpg",
+   "sizzle-reel/pdoom-deterministic-dust-motes/frame-004.5s.jpg"
   ]
  },
  {
